@@ -1,0 +1,42 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+.register-card {
+    width: 420px;
+    border: none;
+    border-radius: 16px;
+    background: #ffffff;
+}
+
+.register-card .card-body {
+    border-radius: 16px;
+}
+
+.btn-primary {
+    background-color: #4a69bd;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #1e3799;
+}
+
+.form-control {
+    border-radius: 8px;
+    box-shadow: none;
+    border: 1px solid #ced4da;
+    transition: 0.3s;
+}
+
+.form-control:focus {
+    border-color: #4a69bd;
+    box-shadow: 0 0 0 0.2rem rgba(74, 105, 189, 0.25);
+}
